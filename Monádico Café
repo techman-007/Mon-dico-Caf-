@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú de Cafés</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fdfcfb;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #6f4e37;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    h1 {
+      margin: 0;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .item {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 1rem;
+      transition: transform 0.2s ease;
+    }
+    .item:hover {
+      transform: scale(1.03);
+    }
+    .item h2 {
+      margin-top: 0;
+      color: #6f4e37;
+    }
+    .price {
+      font-weight: bold;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☕ Menú de Cafés</h1>
+    <p>El rincón del café de Mario</p>
+  </header>
+  
+  <section class="menu">
+    <div class="item">
+      <h2>Espresso</h2>
+      <p>Café intenso y concentrado.</p>
+      <p class="price">$1200</p>
+    </div>
+    
+    <div class="item">
+      <h2>Cappuccino</h2>
+      <p>Espresso con leche espumada y un toque de cacao.</p>
+      <p class="price">$1800</p>
+    </div>
+    
+    <div class="item">
+      <h2>Latte</h2>
+      <p>Suave mezcla de café con abundante leche.</p>
+      <p class="price">$1700</p>
+    </div>
+    
+    <div class="item">
+      <h2>Mocaccino</h2>
+      <p>Café, chocolate y leche espumada.</p>
+      <p class="price">$1900</p>
+    </div>
+  </section>
+</body>
+</html>
